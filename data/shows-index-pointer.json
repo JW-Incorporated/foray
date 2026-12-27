@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "export_version": "Sat, 19 Dec 2026 23:30:21 GMT",
-  "release_tag": "shows-index-sat-19-dec-2026-23-30-21-gmt",
-  "asset_base_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-19-dec-2026-23-30-21-gmt",
-  "manifest_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-19-dec-2026-23-30-21-gmt/manifest.json",
-  "published_at": "2026-12-20T12:23:39.875Z",
+  "export_version": "Sat, 26 Dec 2026 23:27:01 GMT",
+  "release_tag": "shows-index-sat-26-dec-2026-23-27-01-gmt",
+  "asset_base_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-26-dec-2026-23-27-01-gmt",
+  "manifest_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-26-dec-2026-23-27-01-gmt/manifest.json",
+  "published_at": "2026-12-27T13:25:59.912Z",
   "counts": {
-    "read": 4795513,
-    "in_4a": 886808,
-    "canonical": 877549
+    "read": 4801370,
+    "in_4a": 886375,
+    "canonical": 877150
   },
   "shards_published": true,
   "shard_releases": [
     {
-      "tag": "shows-index-sat-19-dec-2026-23-30-21-gmt-shards-1",
-      "asset_base_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-19-dec-2026-23-30-21-gmt-shards-1",
+      "tag": "shows-index-sat-26-dec-2026-23-27-01-gmt-shards-1",
+      "asset_base_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-26-dec-2026-23-27-01-gmt-shards-1",
       "first_key": "00",
       "last_key": "p6",
       "count": 900
     },
     {
-      "tag": "shows-index-sat-19-dec-2026-23-30-21-gmt-shards-2",
-      "asset_base_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-19-dec-2026-23-30-21-gmt-shards-2",
+      "tag": "shows-index-sat-26-dec-2026-23-27-01-gmt-shards-2",
+      "asset_base_url": "https://github.com/JW-Incorporated/foray/releases/download/shows-index-sat-26-dec-2026-23-27-01-gmt-shards-2",
       "first_key": "p7",
       "last_key": "zz",
       "count": 395
